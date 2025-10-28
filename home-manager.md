@@ -1,0 +1,2 @@
+- home.activation
+  - activation の段階: https://scrapbox.io/mrsekut-p/lib.hm.dag
