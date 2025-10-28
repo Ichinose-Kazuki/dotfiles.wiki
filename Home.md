@@ -1,0 +1,2 @@
+* nixosConfiguration
+* home manager
