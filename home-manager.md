@@ -8,6 +8,9 @@
       10月 29 01:45:16 x1carbon hm-activate-kazuki[328975]: checkKittyTheme を有効化しています
       10月 29 01:45:16 x1carbon hm-activate-kazuki[328975]: checkLinkTargets を有効化しています
       10月 29 01:45:16 x1carbon hm-activate-kazuki[328975]: writeBoundary を有効化しています
-      10月 29 01:45:17 x1carbon hm-activate-kazuki[328975]: copySshConfig を有効化しています
-      10月 29 01:45:17 x1carbon hm-activate-kazuki[329086]: install: cannot stat 'Include': No such file or directory
+      10月 29 01:47:33 x1carbon hm-activate-kazuki[331952]: linkGeneration を有効化しています
+      10月 29 01:47:33 x1carbon hm-activate-kazuki[331952]: /home/kazuki から無効なリンクを消去しています
+      10月 29 01:47:33 x1carbon hm-activate-kazuki[331952]: ホームファイルのリンクを /home/kazuki に作っています
+      10月 29 01:47:33 x1carbon hm-activate-kazuki[331952]: copySshConfig を有効化しています
+      10月 29 01:47:33 x1carbon hm-activate-kazuki[332296]: install: cannot stat 'Include': No such file or directory
       ```
